@@ -98,6 +98,8 @@ def main():
     sd = ImageDraw.Draw(sweep)
     pts = []
     import math as _m
+import utils.transport
+import utils.session
     for i in range(161):
         t = i / 160
         x = -120 + t * (W + 240)
